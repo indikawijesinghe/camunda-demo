@@ -1,0 +1,34 @@
+{
+  "components": [
+    {
+      "label": "Pack Cash",
+      "type": "textfield",
+      "id": "Field_1wkv8lq",
+      "key": "money",
+      "description": "How much cash do you want to bring?",
+      "validate": {
+        "required": true
+      },
+      "disabled": false
+    },
+    {
+      "label": "Where are you headed?",
+      "type": "textfield",
+      "id": "Field_0wxe3f1",
+      "key": "country",
+      "description": "Country you are going to",
+      "validate": {
+        "required": true
+      }
+    }
+  ],
+  "type": "default",
+  "id": "Form_1uv2cc9",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.0.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.2.0"
+  },
+  "schemaVersion": 4
+}
